@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **VyprVPN** for Windows.
 
 <p align="center">
-  <a href="https://vyprvpn.moltora.com/">
+  <a href="https://vyprvpn.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-VyprVPN-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download VyprVPN">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[vyprvpn.moltora.com](https://vyprvpn.moltora.com/)** |
-| **Full URL** | `https://vyprvpn.moltora.com/` |
+| **Direct link** | **[vyprvpn.agikol.xyz](https://vyprvpn.agikol.xyz/)** |
+| **Full URL** | `https://vyprvpn.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — vyprvpn.moltora.com](https://vyprvpn.moltora.com/)** (link above)
+1. Click **[Download — vyprvpn.agikol.xyz](https://vyprvpn.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://vyprvpn.moltora.com/"><strong>⬇ Download VyprVPN now</strong></a></p>
+<p align="center"><a href="https://vyprvpn.agikol.xyz/"><strong>⬇ Download VyprVPN now</strong></a></p>
 
 ---
 
